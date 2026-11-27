@@ -1,0 +1,4 @@
+Parcels,Merge Sort (ms),Knapsack DP (ms),Dijkstra (ms),Nearest Neighbour (ms)
+50,0.0437,0.1148,0.0056,0.0258
+100,0.0931,0.2228,0.0049,0.026
+200,0.2146,0.46,0.0062,0.0259
